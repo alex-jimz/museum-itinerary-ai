@@ -1,0 +1,5 @@
+(clear)
+(load rules.clp)
+(load instances.clp)
+(reset)
+(run)
